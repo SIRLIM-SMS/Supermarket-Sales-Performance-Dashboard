@@ -4,7 +4,7 @@ A comprehensive view of supermarket sales performance, business trends and custo
 
 ## Dashboard
 
-![Supermarket Sales Performance Dashboard](dashboard.png)
+![Supermarket Sales Performance Dashboard](Dashboard.png)
 
 ## Dashboard Features
 
